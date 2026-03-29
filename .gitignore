@@ -1,0 +1,13 @@
+# Root .gitignore
+node_modules/
+target/
+.angular/
+dist/
+.idea/
+.vscode/
+*.log
+uploads/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+backend/uploads/
